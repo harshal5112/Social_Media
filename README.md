@@ -1,91 +1,73 @@
-# 🚀 Social Media Backend – Spring Boot + JPA
+# 🚀 JPA Relationships API – Spring Boot
 
-A production-style **Social Media Backend Application** built using **Java, Spring Boot, Hibernate, and H2 Database**.
+A backend practice project focused on implementing **real-world JPA/Hibernate relationships** and understanding how complex entity mappings behave in production systems.
 
-This project focuses on implementing real-world backend engineering concepts such as complex entity relationships, cascading operations, fetch strategies, and clean REST API architecture — instead of just basic CRUD.
-
----
-
-## 🎯 Project Overview
-
-Designed and developed a scalable backend system that models real-world relational data including users, roles, posts, carts, orders, payments, and addresses using Spring Data JPA.
-
-The goal was to gain hands-on experience with database relationships and Hibernate internals used in production systems.
+Built a small **Social Media style REST API** to design, test, and optimize One-to-One, One-to-Many, and Many-to-Many relationships with proper cascading and fetch strategies.
 
 ---
 
-## 🚀 Key Implementations
+## ✨ Key Highlights
 
-- Designed normalized relational database schema
-- Implemented One-to-One relationships
-- Implemented One-to-Many & Many-to-One mappings
-- Implemented Many-to-Many associations using Join Tables
-- Built bi-directional relationships using mappedBy
-- Configured Cascade operations (PERSIST, REMOVE, ALL)
-- Optimized performance using Lazy & Eager Fetch strategies
-- Resolved circular JSON references using @JsonIgnore
-- Handled Hibernate StaleObjectStateException
-- Managed nested entity persistence with transactions
-- Developed RESTful APIs with proper layering
-- Followed clean architecture (Controller → Service → Repository)
+✔ Designed multiple interconnected entities  
+✔ Implemented One-to-One, One-to-Many, Many-to-Many mappings  
+✔ Bi-directional relationships with proper owning side handling  
+✔ Cascade operations (ALL, PERSIST, REMOVE)  
+✔ Lazy vs Eager loading optimization  
+✔ Solved circular JSON issues using `@JsonIgnore`  
+✔ Resolved Hibernate `StaleObjectStateException`  
+✔ Built and tested REST APIs for all modules  
+✔ Clean layered architecture (Controller → Service → Repository)
 
 ---
 
-## 🏗️ Database / ER Design
+## 🛠 Tech Stack
 
-### Core Entities
-
-- Users
-- Roles
-- Posts / Social data
-- Cart & CartItems
-- Orders & OrderItems
-- Products & Categories
-- Payments
-- Addresses
-
-### Concepts Practiced
-
-- Foreign Keys
-- Join Tables
-- Normalization
-- Relationship Mapping
-- Bidirectional Associations
-- Multi-entity Transactions
+- Java
+- Spring Boot
+- Spring Data JPA (Hibernate)
+- H2 Database
+- Maven
+- Lombok
 
 ---
 
-## 🖼️ ER Diagram
+## 🧩 Architecture
 
-<img width="817" height="856" alt="Image" src="https://github.com/user-attachments/assets/f1ca957d-1e8e-411a-9fc3-c1116121aa37" />
+```
+Controller  →  Service  →  Repository  →  Database
+```
 
-
----
-
-## 🛠️ Tech Stack
-
-| Technology | Purpose |
-|-----------|---------|
-| Java | Core language |
-| Spring Boot | Backend framework |
-| Spring Data JPA | ORM layer |
-| Hibernate | ORM implementation |
-| H2 Database | Development & testing database |
-| Maven | Build tool |
-| Postman | API testing |
+- Controller → REST endpoints  
+- Service → Business logic  
+- Repository → JPA operations  
+- Entity → Relationship mapping  
 
 ---
 
-## 📂 Project Structure
+## ⚙️ Run Locally
 
-controller → REST APIs
+```bash
+git clone <https://github.com/harshal5112/Social_Media>
+mvn spring-boot:run
+```
 
-service → business logic
+H2 Console:
+```
+http://localhost:8080/h2-console
+```
 
-repository → database operations (JPA)
+---
 
-entity → database models
+## 🎯 Outcome
 
-config → configuration files
+This project helped me:
 
+- Model relational databases correctly
+- Implement complex entity relationships
+- Understand cascading & fetch performance
+- Handle real Hibernate edge cases
+- Build production-style backend APIs
 
+---
+
+⭐ Clean implementation focused on **backend fundamentals + database design mastery**
