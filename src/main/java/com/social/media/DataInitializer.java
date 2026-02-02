@@ -79,9 +79,9 @@ public class DataInitializer {
             post3.setSocialUser(user3);
 
             // Save posts to the database (assuming you have a PostRepository)
-             postRepository.save(post1);
-             postRepository.save(post2);
-             postRepository.save(post3);
+            postRepository.save(post1);
+            postRepository.save(post2);
+            postRepository.save(post3);
 
             // Create some social profiles
             SocialProfile profile1 = new SocialProfile();

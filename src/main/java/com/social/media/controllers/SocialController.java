@@ -13,17 +13,14 @@ import java.util.List;
 public class SocialController {
     @Autowired
     private SocialService socialService;
-
     @GetMapping("/social/users")
     public ResponseEntity<List<SocialUser>> getUsers(){
         return new ResponseEntity<>(socialService.getAllUsers(), HttpStatus.OK);
     }
-
     @PostMapping("/social/users")
     public ResponseEntity<SocialUser> saveUser(@RequestBody SocialUser socialUser){
         return new ResponseEntity<>(socialService.saveUser(socialUser), HttpStatus.CREATED);
     }
-
     @DeleteMapping("/social/users/{userId}")
     public ResponseEntity<String> deleteUser(@PathVariable Long userId){
         socialService.deleteUser(userId);
